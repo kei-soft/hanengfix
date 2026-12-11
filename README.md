@@ -7,8 +7,6 @@
 
 ![한영픽스 화면](docs/screenshot.png)
 
-[![소개 영상 (22초)](docs/intro-poster.jpg)](docs/intro-short.mp4)
-
 ## 기능
 
 - **양방향 변환**: 영타 ↔ 한글 자동 감지. 표준 두벌식 (복모음, 겹받침, 연음 규칙)
@@ -42,7 +40,7 @@ HanEngFix/Services/TextReplaceService.cs  클립보드 + SendInput으로 선택 
 HanEngFix/Services/TrayIconService.cs     트레이 아이콘
 HanEngFix/Services/StartupService.cs      시작 프로그램 등록
 HanEngFix/Models/AppSettings.cs           설정 (JSON)
-docs/                                     README용 화면·소개 영상
+docs/                                     README용 화면
 ```
 
 한/영 키 두 번 단축키는 키보드 훅을 설치하지만 한/영 키 외의 입력은 보지 않고 그대로 통과시킵니다.
