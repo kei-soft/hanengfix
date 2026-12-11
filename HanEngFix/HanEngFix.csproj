@@ -34,4 +34,8 @@
     <Compile Include="$(ZipRushDir)\ZipRushDark.cs" Link="ZipRushDark.cs" /> <!-- 라이트/다크 전환 (공용) -->
   </ItemGroup>
 
+  <Target Name="CheckZipRush" BeforeTargets="BeforeBuild" Condition="!Exists('$(ZipRushDir)\ZipRushTheme.xaml')">
+    <Error Text="공용 ZipRushTheme이 없습니다. $(ZipRushDir) 에 ZipRushTheme.xaml, ZipRushDark.cs를 두세요." />
+  </Target>
+
 </Project>

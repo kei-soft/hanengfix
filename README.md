@@ -5,6 +5,10 @@
 - 소개·다운로드: https://keisoft.kr/hanengfix/
 - Windows 10 / 11 (x64), WPF (.NET 10), NuGet 패키지 없음
 
+![한영픽스 화면](docs/screenshot.png)
+
+[![소개 영상 (22초)](docs/intro-poster.jpg)](docs/intro-short.mp4)
+
 ## 기능
 
 - **양방향 변환**: 영타 ↔ 한글 자동 감지. 표준 두벌식 (복모음, 겹받침, 연음 규칙)
@@ -17,7 +21,7 @@
 
 ## 빌드
 
-[.NET 10 SDK](https://dotnet.microsoft.com/)가 필요합니다.
+[.NET 10 SDK](https://dotnet.microsoft.com/)가 필요합니다. UI는 공용 `ZipRushTheme`(`ZipRushTheme.xaml`, `ZipRushDark.cs`)를 링크로 가져오는데 이 저장소에는 들어 있지 않으므로, 저장소 루트의 `_Shared\ZipRushTheme\` 폴더에 두어야 빌드됩니다.
 
 ```powershell
 dotnet run --project HanEngFix
@@ -38,7 +42,7 @@ HanEngFix/Services/TextReplaceService.cs  클립보드 + SendInput으로 선택 
 HanEngFix/Services/TrayIconService.cs     트레이 아이콘
 HanEngFix/Services/StartupService.cs      시작 프로그램 등록
 HanEngFix/Models/AppSettings.cs           설정 (JSON)
-_Shared/ZipRushTheme/                     공용 UI 테마 (csproj에서 링크)
+docs/                                     README용 화면·소개 영상
 ```
 
 한/영 키 두 번 단축키는 키보드 훅을 설치하지만 한/영 키 외의 입력은 보지 않고 그대로 통과시킵니다.
