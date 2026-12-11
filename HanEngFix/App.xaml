@@ -1,0 +1,14 @@
+<Application x:Class="HanEngFix.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             ThemeMode="Light"
+             ShutdownMode="OnExplicitShutdown">
+    <!-- ZipRush 공용 테마. 시스템 다크 모드를 따르지 않고 라이트로 시작하며, 이후 Theme.Apply가 설정대로 바꾼다 -->
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="ZipRushTheme.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
